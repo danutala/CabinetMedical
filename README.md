@@ -31,6 +31,4 @@ Diagramele de modelare a sistemului sunt realizate cu **PlantUML** pentru a docu
 - **Diagrama de Clase (Class Diagram):** descrie entitățile principale (`Pacient`, `Medic`, `Programare`, `Consultatie`, `Tratament` etc.) și relațiile dintre ele.
 - **Diagrame de Secvență / Activitate:** ilustrează fluxurile critice (ex.: realizarea unei programări, înregistrarea unei consultații).
 
-Exemplu de includere a unei diagrame exportate (`.png` / `.svg`) în README:
 
-```markdown

@@ -9,7 +9,7 @@ Aplicație pentru gestionarea activității unui cabinet medical, concepută pen
 ## Resurse și documentație vizuală
 
 - **Prototip / Design Figma:** [Deschide proiectul în Figma (Talalaev Daniel — P-2523)] https://www.figma.com/design/nf5HMS8JLOl03hWgaAqmOy/Gestionare-Cabinet-Mediical?node-id=0-1&p=f
-- **Diagrame UML (PlantUML):** [Vezi diagramele PlantUML în repository](./docs/UML/) *(sau [Link direct PlantUML]https://plantuml.com/
+- **Diagrame UML (PlantUML):** [Vezi diagramele PlantUML în repository](./CabinetMedical/UML/) *(sau [Link direct PlantUML]https://plantuml.com/
 
 ---
 

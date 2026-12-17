@@ -1,0 +1,31 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Utilizator" as User
+actor "Administrator" as Admin
+
+rectangle "Sistem Programări" {
+  usecase "Autentificare" as UC_Auth
+  usecase "Vizualizare servicii / disponibilitate" as UC_View
+  usecase "Adăugare programare" as UC_Add
+  usecase "Anulare / modificare programare" as UC_Mod
+  usecase "Administrare servicii și orar" as UC_AdminServ
+  usecase "Gestionare utilizatori și programări" as UC_AdminUsers
+  usecase "Verificare disponibilitate" as UC_Check
+}
+
+User --> UC_Auth
+User --> UC_View
+User --> UC_Add
+User --> UC_Mod
+
+Admin --> UC_Auth
+Admin --> UC_View
+Admin --> UC_AdminServ
+Admin --> UC_AdminUsers
+
+UC_Add ..> UC_Check : <<include>>
+UC_Add ..> UC_Auth : <<include>>
+UC_Mod ..> UC_Auth : <<include>>
+@enduml

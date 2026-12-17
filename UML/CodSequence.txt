@@ -1,0 +1,21 @@
+@startuml
+autonumber
+actor Utilizator
+participant "Interfață (UI)" as UI
+participant "Serviciu Autentificare" as Auth
+participant "Bază de Date" as DB
+
+Utilizator -> UI : Introduce email/utilizator și parolă
+UI -> Auth : autentifica(credentiale)
+Auth -> DB : cautaUtilizator(email)
+DB --> Auth : dateUtilizator / null
+
+alt Utilizator găsit și parolă validă
+  Auth -> Auth : genereazaTokenSesiune()
+  Auth --> UI : autentificareReusita(token)
+  UI --> Utilizator : Redirecționează către cont
+else Credențiale invalide
+  Auth --> UI : eroareAutentificare("Date incorecte")
+  UI --> Utilizator : Afișează mesaj de eroare
+end
+@enduml

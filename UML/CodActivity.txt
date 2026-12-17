@@ -1,0 +1,21 @@
+@startuml
+start
+:Utilizatorul deschide secțiunea de programări;
+:Alege serviciul, data și intervalul orar;
+:Sistemul verifică disponibilitatea;
+
+if (Intervalul este disponibil?) then (da)
+  :Sistemul afișează confirmarea și rezervarea este salvată;
+  :Trimite notificare / confirmare utilizatorului;
+else (nu)
+  :Sistemul afișează mesaj de indisponibilitate;
+  :Alege alt interval orar?;
+  if (Continuă?) then (da)
+    -> Alege alt interval;
+  else (nu)
+    stop
+  endif
+endif
+
+stop
+@enduml
